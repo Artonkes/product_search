@@ -1,26 +1,52 @@
 import asyncio
-import json
+import random
+from pathlib import Path
 
+from functions import sort_products
+from Marketplaces.ozon_pars import OzonPars
 from Marketplaces.wildberries_pars import WbPars
 from Marketplaces.yandexmarket_pars import YMPars
-from Marketplaces.ozon_pars import OzonPars
+
+BASE_DIR = Path(__file__).resolve().parent
+_search_done: dict[str, asyncio.Event] = {}
+
+
+def register_search(user_id: str) -> None:
+    _search_done[str(user_id)] = asyncio.Event()
+
+
+async def wait_for_search(user_id: str, timeout: float = 180) -> bool:
+    event = _search_done.get(str(user_id))
+    if event is None:
+        return True
+    try:
+        await asyncio.wait_for(event.wait(), timeout=timeout)
+        return True
+    except asyncio.TimeoutError:
+        return False
+
 
 async def main(pars_inp, scrolls, user_id):
-    # Создаем индивидуальный файл для пользователя
-    output_file = f"{user_id}_PRODUCTS_DATA.json"
-    with open(output_file, 'w', encoding='utf-8') as file:
-        json.dump([], file, ensure_ascii=False, indent=4)
+    user_id = str(user_id)
+    output_file = BASE_DIR / f"{user_id}_PRODUCTS_DATA.json"
+    sorted_file = BASE_DIR / f"{user_id}_SORTED_PRODUCTS_DATA.json"
+    done = _search_done.setdefault(user_id, asyncio.Event())
+    output_file.write_text("[]", encoding="utf-8")
 
-    # Инициализируем парсеры с индивидуальными параметрами
-    oz_parser = OzonPars(scroll_count=scrolls, ozon_inp=pars_inp, user_id=user_id)
-    wb_parser = WbPars(scroll_count=scrolls, wb_inp=pars_inp, user_id=user_id)
-    ym_parser = YMPars(scroll_count=scrolls, ym_inp=pars_inp, user_id=user_id)
+    try:
+        kwargs = dict(scroll_count=scrolls, query=pars_inp, user_id=user_id, output_file=str(output_file))
+        parsers = [OzonPars(**kwargs), WbPars(**kwargs), YMPars(**kwargs)]
 
-    # Запускаем парсеры асинхронно
-    await asyncio.gather(
-        # oz_parser.ozon_parse(),
-        wb_parser.wb_parse(),
-        ym_parser.ym_parse(),
-    )
+        # Последовательно, а не через gather: три браузера с одного IP выглядят подозрительнее
+        for index, parser in enumerate(parsers):
+            if index:
+                await asyncio.sleep(random.uniform(5, 15))
+            await parser.parse()
+
+        await asyncio.to_thread(sort_products, input_file=str(output_file), output_file=str(sorted_file))
+    finally:
+        done.set()
+
+
 if __name__ == "__main__":
-    asyncio.run(main(pars_inp='Телефон', scrolls=5, user_id=0))
+    asyncio.run(main(pars_inp="Телефон", scrolls=5, user_id=0))
