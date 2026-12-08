@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сравнение товаров с Wildberries, Ozon и Яндекс Маркета и поиск лучшего предложения">
+  <title>Дешёвка — поиск лучшего товара</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script src="/static/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <span class="brand-mark">Д</span>
+      <span class="brand-text">Дешёвка<small>поиск лучшего товара</small></span>
+    </a>
+    <nav class="site-nav">
+      <a href="/">Главная</a>
+      <a href="/#about">О сервисе</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home-view" class="view home-view">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Wildberries · Ozon · Яндекс Маркет</p>
+          <h1>Найдите лучший товар<span>по цене и рейтингу</span></h1>
+          <p class="hero-text">Один запрос — и мы соберём предложения с трёх маркетплейсов, отфильтруем их и покажем лучшие первыми.</p>
+          <div class="market-row" aria-label="Маркетплейсы">
+            <span class="market-chip chip-wb">Wildberries</span>
+            <span class="market-chip chip-ozon">Ozon</span>
+            <span class="market-chip chip-ym">Яндекс Маркет</span>
+          </div>
+        </div>
+
+        <form id="search-form" class="search-card" novalidate>
+          <h2 class="card-title">Что ищем?</h2>
+          <label class="field">
+            <span class="field-label">Поисковый запрос</span>
+            <input type="text" id="query-input" name="input" placeholder="Например: беспроводные наушники" required autocomplete="off">
+          </label>
+
+          <div class="field-group">
+            <fieldset class="field">
+              <legend class="field-label">Цена, ₽</legend>
+              <div class="pair">
+                <input type="number" id="min-price-input" name="min_price" min="0" step="1" placeholder="От" aria-label="Минимальная цена">
+                <input type="number" id="max-price-input" name="max_price" min="0" step="1" placeholder="До" aria-label="Максимальная цена">
+              </div>
+            </fieldset>
+            <fieldset class="field">
+              <legend class="field-label">Рейтинг</legend>
+              <div class="pair">
+                <input type="number" id="min-rating-input" name="min_rating" min="0" max="5" step="0.1" placeholder="От" aria-label="Минимальный рейтинг">
+                <input type="number" id="max-rating-input" name="max_rating" min="0" max="5" step="0.1" placeholder="До" aria-label="Максимальный рейтинг">
+              </div>
+            </fieldset>
+          </div>
+
+          <label class="field">
+            <span class="field-label">Глубина поиска</span>
+            <select id="scrolls-input" name="scrolls">
+              <option value="3">Быстро — 3 прокрутки</option>
+              <option value="5" selected>Обычно — 5 прокруток</option>
+              <option value="10">Подробно — 10 прокруток</option>
+              <option value="20">Максимум — 20 прокруток</option>
+            </select>
+          </label>
+
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+          <button type="submit" class="primary-button" id="search-button">
+            <span class="button-text">Найти лучший товар</span>
+            <span class="button-loader" hidden></span>
+          </button>
+          <p class="form-hint">Фильтры можно будет изменить на странице результатов без повторного парсинга.</p>
+        </form>
+      </div>
+
+      <div class="steps" id="about">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <h3>Введите запрос</h3>
+          <p>Укажите товар, желаемую цену и минимальный рейтинг.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <h3>Собираем предложения</h3>
+          <p>Парсим карточки с Wildberries, Ozon и Яндекс Маркета.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <h3>Выбираем лучшее</h3>
+          <p>Товары добавляются автоматически — лучший всегда сверху.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="results-view" class="view results-view" hidden>
+      <div class="results-head">
+        <div>
+          <a class="back-link" href="/">← Новый поиск</a>
+          <h1 id="results-title">Результаты поиска</h1>
+          <p id="results-query" class="results-query"></p>
+        </div>
+        <div id="status" class="status status-running" role="status">
+          <span class="status-dot"></span>
+          <span id="status-text">Запускаем поиск…</span>
+        </div>
+      </div>
+
+      <form id="filter-form" class="filter-bar" novalidate>
+        <div class="filter-field">
+          <span class="field-label">Цена, ₽</span>
+          <div class="pair">
+            <input type="number" id="result-min-price" min="0" step="1" placeholder="От" aria-label="Минимальная цена">
+            <input type="number" id="result-max-price" min="0" step="1" placeholder="До" aria-label="Максимальная цена">
+          </div>
+        </div>
+        <div class="filter-field">
+          <span class="field-label">Рейтинг</span>
+          <div class="pair">
+            <input type="number" id="result-min-rating" min="0" max="5" step="0.1" placeholder="От" aria-label="Минимальный рейтинг">
+            <input type="number" id="result-max-rating" min="0" max="5" step="0.1" placeholder="До" aria-label="Максимальный рейтинг">
+          </div>
+        </div>
+        <button type="submit" class="secondary-button">Применить</button>
+        <button type="button" class="text-button" id="reset-filters">Сбросить</button>
+      </form>
+
+      <div class="results-toolbar">
+        <span id="results-count">Товаров пока нет</span>
+        <label class="sort-label">
+          Сортировка
+          <select id="sort-select">
+            <option value="score">Лучшие первыми</option>
+            <option value="price">Сначала дешевле</option>
+            <option value="rating">По рейтингу</option>
+            <option value="reviews">По отзывам</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <div class="empty-icon">⌕</div>
+        <h2>Пока ничего не найдено</h2>
+        <p id="empty-text">Попробуйте изменить фильтры или вернитесь к новому поиску.</p>
+        <a class="secondary-button" href="/">Новый поиск</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Дешёвка · сравнение цен на трёх маркетплейсах</span>
+    <span>Цены и рейтинги берутся с сайтов магазинов</span>
+  </footer>
+
+  <noscript>
+    <p class="noscript">Для автоматического обновления товаров включите JavaScript.</p>
+  </noscript>
+</body>
+</html>

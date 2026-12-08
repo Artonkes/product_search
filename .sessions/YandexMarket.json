@@ -1,0 +1,333 @@
+{
+  "cookies": [
+    {
+      "name": "skid",
+      "value": "22165009451795683894",
+      "domain": "market.yandex.ru",
+      "path": "/",
+      "expires": 1830243869.383768,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "pi",
+      "value": "I/R9moP2sanyAjQclZnvLu7YMeJekMhsf0KUWLy6utUNbQMGrYaCZFtefzClMnZbgxfiEeO6UvlJj+yvkSUGRDiWcPQ=",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1830243869.383878,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://yandex.ru",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "i",
+      "value": "dSKqTxjgNBIxdz/Wa904MA+26+/6YCSCwGv2yVwQ6ol3wMvwvj68QAr2HU7mEQjC71J5feG47EWfJe/COi+MRvro25c=",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1830243869.38395,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "yandexuid",
+      "value": "4639336441795683894",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1830243870.638049,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "yashr",
+      "value": "2416851981795683894",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1827219869.384066,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://yandex.ru",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "js",
+      "value": "1",
+      "domain": "market.yandex.ru",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "yuidss",
+      "value": "4639336441795683894",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1830243870.638128,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ymex",
+      "value": "2111043895.yrts.1795683895",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1827219895,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "receive-cookie-deprecation",
+      "value": "1",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1828261249,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://yandex.ru",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "yabs-sid",
+      "value": "2439524311795683895",
+      "domain": "mc.yandex.ru",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "gdpr",
+      "value": "0",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ym_uid",
+      "value": "1795683870331423301",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1827219871,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ym_d",
+      "value": "1795683872",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1827219871,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ds-theme-settings",
+      "value": "system",
+      "domain": "market.yandex.ru",
+      "path": "/",
+      "expires": 1827219871,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ds-theme-preference",
+      "value": "light",
+      "domain": "market.yandex.ru",
+      "path": "/",
+      "expires": 1828261230,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_yasc",
+      "value": "mJPbYE3kEupe7gQHT4lrCJndXvQ9LDodWzSeyLvtQQL05ra0b77phLmTJ8BwUDt16kMuuFM=",
+      "domain": ".yandex.net",
+      "path": "/",
+      "expires": 1830243873.018982,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "is_gdpr",
+      "value": "0",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1830243880.280265,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "is_gdpr_b",
+      "value": "CNr5QBDEqQM=",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1830243880.280391,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "LDV",
+      "value": "1",
+      "domain": ".market.yandex.ru",
+      "path": "/",
+      "expires": 1796811595.285508,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "visits",
+      "value": "1795683894-1795683894-1796725221",
+      "domain": ".market.yandex.ru",
+      "path": "/",
+      "expires": 1831285195.28562,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_yasc",
+      "value": "hBJw9fkOlVFHsC3wC7RyheuEIZf0cwUmC/YYA3pO0MEjydpnO/TrbP9wVkCLPx6h22Sksl0u",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1831285195.285733,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lg_ag_sh",
+      "value": "1",
+      "domain": "market.yandex.ru",
+      "path": "/",
+      "expires": 1796728821,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "bh",
+      "value": "EiciQ2hyb21pdW0iO3Y9IjE1OSIsICJOb3QvQSlCcmFuZCI7dj0iOCIaA3g4NiIMMTU5LjAuODE1NC42KgI/MDoJIldpbmRvd3MiQgQxMC4wSgI2NFI1IkNocm9taXVtIjt2PSIxNTkuMC44MTU0LjYiLCJOb3QvQSlCcmFuZCI7dj0iOC4wLjAuMCJggrTf2AZqHtzK4f8IktihsQOfz+HqA/v68OcN6//99g+d+s6HCA==",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1831285224.850589,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ym_isad",
+      "value": "1",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1796797224,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://market.yandex.ru",
+      "localStorage": [
+        {
+          "name": "baobabPrevPageId",
+          "value": "[{\"pageId\":\"d9d90\",\"pageReqId\":\"1796725221745/14d99ffddaf3681d7799c9e648c32467, 1796725221745/14d99ffddaf3681d7799c9e648c32467\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=PIxel+9\"},{\"pageId\":\"c7e00\",\"pageReqId\":\"1795683894389/dc26bf28de2c09ac9f33ab66abe84529, 1795683894389/dc26bf28de2c09ac9f33ab66abe84529\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD&rs=eJwzUvzEKMHBKLDwEKsEg8bzbh6Nz2dYNc4eZdVoPM66l-lLBoctAMY8DB4%2C\"},{\"pageId\":\"c7e00\",\"pageReqId\":\"1795683894389/dc26bf28de2c09ac9f33ab66abe84529, 1795683894389/dc26bf28de2c09ac9f33ab66abe84529\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD\"}]"
+        },
+        {
+          "name": "chefCart",
+          "value": "{\"keys\":[\"chefCart\"],\"data\":{\"chefCart\":{}},\"meta\":{\"chefCart\":{\"timestamp\":1795683871555}},\"timestamp\":1795683871555,\"version\":\"mf-search.2026.11.28.1.t4889507766\"}"
+        },
+        {
+          "name": "_ym85141069_lsid",
+          "value": "1139321605183"
+        },
+        {
+          "name": "cartModel",
+          "value": "{\"keys\":[],\"data\":{},\"meta\":{},\"timestamp\":1795683870897,\"version\":\"mf-search.2026.11.28.1.t4889507766\"}"
+        },
+        {
+          "name": "_ym85141069:0_reqNum",
+          "value": "6"
+        },
+        {
+          "name": "beerka",
+          "value": "3.3.1"
+        },
+        {
+          "name": "_ym44910898:0_reqNum",
+          "value": "6"
+        },
+        {
+          "name": "_ym3_lsid",
+          "value": "902965961287"
+        },
+        {
+          "name": "_ym3:0_reqNum",
+          "value": "12"
+        },
+        {
+          "name": "_ym108857842_lsid",
+          "value": "951221648501"
+        },
+        {
+          "name": "_ym108857842:0_reqNum",
+          "value": "6"
+        },
+        {
+          "name": "_ym_synced",
+          "value": "{}"
+        },
+        {
+          "name": "vpuid",
+          "value": "8rm98bmy0s"
+        },
+        {
+          "name": "_ym_wasSynced",
+          "value": "{\"time\":1795683870764,\"params\":{\"webvisor\":{\"ad_recp\":\"0\",\"recp\":\"0\"},\"dr\":\"AgNxdRwzusXDPwl0WOkDw4FnHlcfDXGxP8Dn6mwt1qjTsH/Y6x2CLHSB4cCzjyqMuuErHHHw1x428L2gTn7/6/kP/fqbC37d+psLdb+eVOwf9jrHYIscM7rFwz8JdFjpA8OBZx5XHw1xsT/A5+psLdao07B/2Osdgix0geHAs48qjLrhKxxx8NceNvC9oE5+/+v5D/36mwt+3fqbC3W/nlTsH/Y6x2CLHDO6xcMzJAFRwz8bf55XDzzbFjpA8OBZx5Ww2NnWdxtcxY4Z3WLhmZIAqOGfjb/PK4eebYsdIHhwLOPK2Gxs6zuNrmLMnhLsahGzYEY3JDtsBY8beBvfIf+ukDw4QPDihsLwZW4pTGxGhnu3Dn50geHAs48qjX7bB2Nif4MeYRA3nMWZPCXY1CNmwIxuSHbYCx428De+Q/9dIHhwgeHFDYXgytxSmNiNDPduHPzrrHYMprLtAJzFmTwl2NQjZsCMbkh22AseNvA3vkP/XSB4cIHhxQ2F4MrcUpjYjQz3bhz86fwXbEezmLMnhLsahGzYEY3JDtsBY8beBvfIf+ukDw4QPDihsLwZW4pTGxGhnu3Dn50geHAs48qjX7bB2Nif4MeYRA3nMWZPCXY1CNmwIxuSHbYCx428De+Q/9dIHhwgeHFDYXgytxSmNiNDPduHPzrrHYMprLtAJzFmTwl2NQjZsCMbkh22AseNvA3vkP/XSB4cIHhxQ2F4MrcUpjYjQz3bhz86fwXbEezmOQ==\",\"sbp\":{\"a\":\"Si2eUK2z6YeeAz4SAdBvESY1691I8rCLPNutcJqlN6nSiUiQ/+bi1NWiG6aiwOtf\",\"b\":\"3T7doZM3Ft4b76ZsPdWHrcBRteiFn/g07tsl+dJbJipCjTMrwGtUEWJmzdlfRklM\"},\"eu\":0,\"region\":\"RU\",\"rt\":1,\"hittoken\":\"1795683895_4d0bd889773024a59d09509a8763a77e4151faf5b1b9401af1893864036e6741\",\"mdd\":\"https://mdd.yandex.net\",\"wstoken\":\"11215.tKWWHQ_gOBniT1Pgn9QUbv7Qdze2qhx0_SQBkIlvCLbFy_v2eS37pcsh3FxQHXPT0vkd8wmvuHqJePmfVE8u1WmdMDMGUPmM4a0xh_niECM,.4odYoY5IZ1H9BZTQKWY-GYTBDfE,\",\"ewd\":1,\"hidv2\":\"7029835901167992877\",\"ymclid\":\"7029835901167992877\"}}"
+        },
+        {
+          "name": "_ym90147109_lsid",
+          "value": "643413134481"
+        },
+        {
+          "name": "_ym_uid",
+          "value": "\"1795683870331423301\""
+        },
+        {
+          "name": "_ym90147109:0_reqNum",
+          "value": "6"
+        },
+        {
+          "name": "cpc",
+          "value": "{\"keys\":[],\"data\":{},\"meta\":{},\"timestamp\":1795683871194,\"version\":\"mf-search.2026.11.28.1.t4889507766\"}"
+        },
+        {
+          "name": "_ym44910898_lsid",
+          "value": "1668731605321"
+        }
+      ]
+    }
+  ]
+}
