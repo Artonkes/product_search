@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Сравнение товаров с Wildberries, Ozon и Яндекс Маркета и поиск лучшего предложения">
-  <title>Дешёвка — поиск лучшего товара</title>
-  <link rel="stylesheet" href="/static/css/style.css">
-  <script src="/static/js/main.js" defer></script>
+  <title>Product search — поиск лучшего товара</title>
+  <link rel="stylesheet" href="/static/css/style.css?v=2">
+  <script src="/static/js/main.js?v=2" defer></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="/">
       <span class="brand-mark">Д</span>
-      <span class="brand-text">Дешёвка<small>поиск лучшего товара</small></span>
+      <span class="brand-text">Product search<small>поиск лучшего товара</small></span>
     </a>
     <nav class="site-nav">
       <a href="/">Главная</a>
@@ -57,16 +57,6 @@
               </div>
             </fieldset>
           </div>
-
-          <label class="field">
-            <span class="field-label">Глубина поиска</span>
-            <select id="scrolls-input" name="scrolls">
-              <option value="3">Быстро — 3 прокрутки</option>
-              <option value="5" selected>Обычно — 5 прокруток</option>
-              <option value="10">Подробно — 10 прокруток</option>
-              <option value="20">Максимум — 20 прокруток</option>
-            </select>
-          </label>
 
           <p id="form-error" class="form-error" role="alert" hidden></p>
           <button type="submit" class="primary-button" id="search-button">

@@ -51,7 +51,7 @@ async def main(pars_inp, scrolls, user_id):
         kwargs = dict(scroll_count=scrolls, query=pars_inp, user_id=user_id, output_file=str(output_file))
         parsers = [
             # OzonPars(**kwargs), 
-            WbPars(**kwargs), 
+            # WbPars(**kwargs), 
             YMPars(**kwargs)]
 
         for index, parser in enumerate(parsers):

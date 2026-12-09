@@ -85,7 +85,7 @@ class BaseParser(ABC):
     captcha_wait_s: float = 180               # ручное решение капчи (только при headless=False)
     geolocation: dict | None = None
 
-    headless: bool = os.getenv("PARSER_HEADLESS", "0") == "1"
+    headless: bool = os.getenv("PARSER_HEADLESS", "1") == "1"
     channel: str | None = os.getenv("PARSER_CHANNEL") or None
 
     def __init__(self, scroll_count, query, user_id, output_file=None):

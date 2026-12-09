@@ -6,7 +6,6 @@ const elements = {
   results: document.getElementById("results-view"),
   searchForm: document.getElementById("search-form"),
   query: document.getElementById("query-input"),
-  scrolls: document.getElementById("scrolls-input"),
   formError: document.getElementById("form-error"),
   searchButton: document.getElementById("search-button"),
   buttonLoader: document.querySelector(".button-loader"),
@@ -374,7 +373,7 @@ async function submitSearch(event) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         input: query,
-        scrolls: Number(elements.scrolls.value),
+        scrolls: 5,
         ...filters,
       }),
     });

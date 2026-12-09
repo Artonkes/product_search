@@ -89,7 +89,7 @@
       "value": "1",
       "domain": ".yandex.ru",
       "path": "/",
-      "expires": 1828261249,
+      "expires": 1828379081,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None",
@@ -151,20 +151,10 @@
       "value": "light",
       "domain": "market.yandex.ru",
       "path": "/",
-      "expires": 1828261230,
+      "expires": 1828379055,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
-    },
-    {
-      "name": "_yasc",
-      "value": "mJPbYE3kEupe7gQHT4lrCJndXvQ9LDodWzSeyLvtQQL05ra0b77phLmTJ8BwUDt16kMuuFM=",
-      "domain": ".yandex.net",
-      "path": "/",
-      "expires": 1830243873.018982,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
     },
     {
       "name": "is_gdpr",
@@ -187,61 +177,111 @@
       "sameSite": "None"
     },
     {
-      "name": "LDV",
-      "value": "1",
-      "domain": ".market.yandex.ru",
-      "path": "/",
-      "expires": 1796811595.285508,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "Strict"
-    },
-    {
       "name": "visits",
-      "value": "1795683894-1795683894-1796725221",
+      "value": "1795683894-1796725221-1796825545",
       "domain": ".market.yandex.ru",
       "path": "/",
-      "expires": 1831285195.28562,
+      "expires": 1831403054.544926,
       "httpOnly": false,
       "secure": true,
       "sameSite": "Lax"
     },
     {
-      "name": "_yasc",
-      "value": "hBJw9fkOlVFHsC3wC7RyheuEIZf0cwUmC/YYA3pO0MEjydpnO/TrbP9wVkCLPx6h22Sksl0u",
+      "name": "_ym_isad",
+      "value": "2",
       "domain": ".yandex.ru",
       "path": "/",
-      "expires": 1831285195.285733,
+      "expires": 1796897521,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
+    },
+    {
+      "name": "mdd",
+      "value": "0",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1796911922,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "spravka",
+      "value": "dD0xNzY1Mjg5NTUwO2k9MTg1LjEzLjE3OS4yNTQ7RD03NkI5QjhCRkRCODkzQ0IyMUNFQzJFM0ZBOURCMDM5RTJFRkUxN0U0OThCNzg4OEU5OTFENjA0NzVDMjBDODlFQzc2N0FDOTgwRDE0RDZBNjt1PTE3NjUyODk1NTA4OTY4NjgzMDQ7aD0wMGUxNWU2NDNjMGRiMDc1MDM5NDhkYjE3ZDA5ZTE0Mw==",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1799417550,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "LDV",
+      "value": "1",
+      "domain": ".market.yandex.ru",
+      "path": "/",
+      "expires": 1796911966.441106,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
     },
     {
       "name": "lg_ag_sh",
       "value": "1",
       "domain": "market.yandex.ru",
       "path": "/",
-      "expires": 1796728821,
+      "expires": 1796846680,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "bh",
-      "value": "EiciQ2hyb21pdW0iO3Y9IjE1OSIsICJOb3QvQSlCcmFuZCI7dj0iOCIaA3g4NiIMMTU5LjAuODE1NC42KgI/MDoJIldpbmRvd3MiQgQxMC4wSgI2NFI1IkNocm9taXVtIjt2PSIxNTkuMC44MTU0LjYiLCJOb3QvQSlCcmFuZCI7dj0iOC4wLjAuMCJggrTf2AZqHtzK4f8IktihsQOfz+HqA/v68OcN6//99g+d+s6HCA==",
-      "domain": ".yandex.ru",
+      "name": "_yasc",
+      "value": "2UOTBRpJ+5dly33qnxV5MUneQcBrdiGBSEjdIvDwrKgAEcT7qqxr/6vsYDmzYmdXbmtrHgI=",
+      "domain": ".yandex.net",
       "path": "/",
-      "expires": 1831285224.850589,
+      "expires": 1831403000.399437,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "_ym_isad",
-      "value": "1",
+      "name": "nlc",
+      "value": "0",
       "domain": ".yandex.ru",
       "path": "/",
-      "expires": 1796797224,
+      "expires": 1796843656,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "server_request_id_market:index",
+      "value": "1796843077499%2F60a6cf56005f0773816672e019938c09%2C%201796843077499%2F60a6cf56005f0773816672e019938c09%2F1%2F1%2F14%2F1",
+      "domain": "market.yandex.ru",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_yasc",
+      "value": "o6hTIzY5rScHyQtoizZ+AzvMj57AiM8FCEwYF2vz7kK+GDCSijVmIQIfvkqku3YxTFK6HDoNDxsf0XEwH4Mj8/Xl",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1831403052.412751,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bh",
+      "value": "EkEiSGVhZGxlc3NDaHJvbWUiO3Y9IjE1OSIsICJOb3QvQSlCcmFuZCI7dj0iOCIsICJDaHJvbWl1bSI7dj0iMTU5IioCPzA6CSJXaW5kb3dzImDKzObYBmoe3Mrh/wiS2KGxA5/P4eoD+/rw5w3r//32D536zocI",
+      "domain": ".yandex.ru",
+      "path": "/",
+      "expires": 1831403056.425955,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -253,11 +293,11 @@
       "localStorage": [
         {
           "name": "baobabPrevPageId",
-          "value": "[{\"pageId\":\"d9d90\",\"pageReqId\":\"1796725221745/14d99ffddaf3681d7799c9e648c32467, 1796725221745/14d99ffddaf3681d7799c9e648c32467\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=PIxel+9\"},{\"pageId\":\"c7e00\",\"pageReqId\":\"1795683894389/dc26bf28de2c09ac9f33ab66abe84529, 1795683894389/dc26bf28de2c09ac9f33ab66abe84529\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD&rs=eJwzUvzEKMHBKLDwEKsEg8bzbh6Nz2dYNc4eZdVoPM66l-lLBoctAMY8DB4%2C\"},{\"pageId\":\"c7e00\",\"pageReqId\":\"1795683894389/dc26bf28de2c09ac9f33ab66abe84529, 1795683894389/dc26bf28de2c09ac9f33ab66abe84529\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD\"}]"
+          "value": "[{\"pageId\":\"42fi0\",\"pageReqId\":\"1796843080826/c659b6c002a30cc4837fe24b7aa1be6f, 1796843080826/c659b6c002a30cc4837fe24b7aa1be6f\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=iphone&rs=eJwzkv3EKMLBKLDwEKsEg8bzbh6NVUdYNT6fYd3LtOemtS0AlhIK6Q%2C%2C\"},{\"pageId\":\"42fi0\",\"pageReqId\":\"1796843080826/c659b6c002a30cc4837fe24b7aa1be6f, 1796843080826/c659b6c002a30cc4837fe24b7aa1be6f\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=iphone\"},{\"pageId\":\"l86g0\",\"pageReqId\":\"1796843030232/3334c68643bad044b0358ca6441e02d6, 1796843030232/3334c68643bad044b0358ca6441e02d6\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=Pixel%209&rs=eJwzkvrEKMjBKLDwEKsEg8bjU6waxze8ldnLJMy42xYAeTUJNw%2C%2C\"},{\"pageId\":\"9v1p0\",\"pageReqId\":\"1796828151277/fd2609dd86803a87e4398d7121602a1e, 1796828151277/fd2609dd86803a87e4398d7121602a1e\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD&rs=eJwz0vzEqMDBKLDwEKsEg8bzbh6NVUdYNRqPs2qcPcqq0QPEG4-y7mVS3zXJBgAtYg8M\"},{\"pageId\":\"atbr0\",\"pageReqId\":\"1796827028011/0ecbae3f2c4f3ea7310eb321a5e9e201, 1796827028011/0ecbae3f2c4f3ea7310eb321a5e9e201\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD&rs=eJwz0vzEqMDBKLDwEKsEg8bzbh6NVUdYNRqPs2qcPcqq0QPEG4-y7mXaIFRhAwAtWg7T\"},{\"pageId\":\"5ket0\",\"pageReqId\":\"1796825592556/b1739b045ae7dcc25cc857b1b2e59c10, 1796825592556/b1739b045ae7dcc25cc857b1b2e59c10\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=Pixel%209&rs=eJwzEv3EyMPBKLDwEKsEg8bjU6x7mVjmi9oBAEkNBm8%2C\"},{\"pageId\":\"l86g0\",\"pageReqId\":\"1796843030232/3334c68643bad044b0358ca6441e02d6, 1796843030232/3334c68643bad044b0358ca6441e02d6\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=Pixel+9\"},{\"pageId\":\"671b0\",\"pageReqId\":\"1796843077499/60a6cf56005f0773816672e019938c09, 1796843077499/60a6cf56005f0773816672e019938c09/1/1/14/1\",\"pageName\":\"market:index\",\"url\":\"https://market.yandex.ru/\"},{\"pageId\":\"d9d90\",\"pageReqId\":\"1796725221745/14d99ffddaf3681d7799c9e648c32467, 1796725221745/14d99ffddaf3681d7799c9e648c32467\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=PIxel+9\"},{\"pageId\":\"c7e00\",\"pageReqId\":\"1795683894389/dc26bf28de2c09ac9f33ab66abe84529, 1795683894389/dc26bf28de2c09ac9f33ab66abe84529\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD&rs=eJwzUvzEKMHBKLDwEKsEg8bzbh6Nz2dYNc4eZdVoPM66l-lLBoctAMY8DB4%2C\"},{\"pageId\":\"9v1p0\",\"pageReqId\":\"1796828151277/fd2609dd86803a87e4398d7121602a1e, 1796828151277/fd2609dd86803a87e4398d7121602a1e\",\"pageName\":\"market:search\",\"url\":\"https://market.yandex.ru/search?text=%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD\"}]"
         },
         {
-          "name": "chefCart",
-          "value": "{\"keys\":[\"chefCart\"],\"data\":{\"chefCart\":{}},\"meta\":{\"chefCart\":{\"timestamp\":1795683871555}},\"timestamp\":1795683871555,\"version\":\"mf-search.2026.11.28.1.t4889507766\"}"
+          "name": "_ym_retryReqs",
+          "value": "{}"
         },
         {
           "name": "_ym85141069_lsid",
@@ -269,15 +309,19 @@
         },
         {
           "name": "_ym85141069:0_reqNum",
-          "value": "6"
+          "value": "42"
         },
         {
           "name": "beerka",
-          "value": "3.3.1"
+          "value": "3.3.2"
+        },
+        {
+          "name": "chefCart",
+          "value": "{\"keys\":[\"chefCart\"],\"data\":{\"chefCart\":{}},\"meta\":{\"chefCart\":{\"timestamp\":1795683871555}},\"timestamp\":1795683871555,\"version\":\"mf-search.2026.11.28.1.t4889507766\"}"
         },
         {
           "name": "_ym44910898:0_reqNum",
-          "value": "6"
+          "value": "42"
         },
         {
           "name": "_ym3_lsid",
@@ -293,7 +337,7 @@
         },
         {
           "name": "_ym108857842:0_reqNum",
-          "value": "6"
+          "value": "42"
         },
         {
           "name": "_ym_synced",
@@ -312,20 +356,32 @@
           "value": "643413134481"
         },
         {
+          "name": "_ym10630330:0_reqNum",
+          "value": "8"
+        },
+        {
           "name": "_ym_uid",
           "value": "\"1795683870331423301\""
         },
         {
           "name": "_ym90147109:0_reqNum",
-          "value": "6"
+          "value": "42"
         },
         {
           "name": "cpc",
           "value": "{\"keys\":[],\"data\":{},\"meta\":{},\"timestamp\":1795683871194,\"version\":\"mf-search.2026.11.28.1.t4889507766\"}"
         },
         {
+          "name": "_ym10630330_lsid",
+          "value": "1605749793837"
+        },
+        {
           "name": "_ym44910898_lsid",
           "value": "1668731605321"
+        },
+        {
+          "name": "_ym10630330_lastHit",
+          "value": "1796828117098"
         }
       ]
     }
